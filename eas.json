@@ -1,0 +1,21 @@
+{
+  "build": {
+    "production": {
+      "ios": {
+        "image": "latest",
+        "resourceClass": "m-medium",
+        "credentialsSource": "remote",
+        "autoIncrement": true
+      },
+      "env": {
+        "EXPO_USE_HERMES": "1",
+        "USE_HERMES": "1"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {}
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "EquiMind 3",
+    "slug": "equimind-3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "equimind3",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.emergentdev.equimind-3",
+      "jsEngine": "hermes",
+      "newArchEnabled": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app may need access to your photo library.",
+        "NSMicrophoneUsageDescription": "This app needs access to your microphone for voice input.",
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition to convert your voice to text."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.equestrianmind.app",
+      "newArchEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-image.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#000"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b634544e-091f-4cf3-aea8-d761802608f5"
+      }
+    },
+    "owner": "emergent-dev",
+    "jsEngine": "hermes",
+    "splash": {
+      "image": "./assets/images/splash-image.png"
+    },
+    "runtimeVersion": "1.0.0"
+  }
+}
