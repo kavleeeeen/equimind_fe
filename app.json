@@ -10,13 +10,14 @@
     "newArchEnabled": false,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.emergentdev.equimind-3",
+      "bundleIdentifier": "com.emergentprod.equimind-3",
       "jsEngine": "hermes",
       "newArchEnabled": false,
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "This app may need access to your photo library.",
         "NSMicrophoneUsageDescription": "This app needs access to your microphone for voice input.",
-        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition to convert your voice to text."
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition to convert your voice to text.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
@@ -48,12 +49,11 @@
       "typedRoutes": true
     },
     "extra": {
-      "router": {},
       "eas": {
-        "projectId": "b634544e-091f-4cf3-aea8-d761802608f5"
+        "projectId": "6505f6ba-4f3d-4f59-9aff-988f9753dc8f"
       }
     },
-    "owner": "emergent-dev",
+    "owner": "emergent-prod",
     "jsEngine": "hermes",
     "splash": {
       "image": "./assets/images/splash-image.png"
